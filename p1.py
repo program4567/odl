@@ -8,8 +8,7 @@ echo "Network Details:"
 ip addr
 echo "Routing Details:"
 ip route
-ping -c 4 127.0.0.1 – In this line use your machine ip address echo "Reconnaissance Completed"
-
+ping -c 4 127.0.0.1 
 
 
 Vi <file_name>.sh
