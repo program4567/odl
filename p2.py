@@ -1,0 +1,9 @@
+
+msfconsole
+search auxiliary/scanner/http/dir_scanner
+use auxiliary/scanner/http/dir_scanner
+set RHOSTS 192.168.1.10
+set RPORT 80
+set THREADS 10
+run
+exit
