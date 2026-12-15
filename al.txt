@@ -1,0 +1,58 @@
+p1
+1. Open the Linux terminal.
+2. Display the hostname.
+3. Identify the IP address.
+4. Display network interface and routing information.
+5. Check network connectivity.
+p2
+1. Open the Kali Linux terminal.
+2. Start the Metasploit Framework.
+3. Search for the HTTP directory scanner module.
+4. Select the directory enumeration module.
+5. Set the target IP address and HTTP port.
+6. Execute the module and observe the results.
+Commands:
+
+msfconsole
+search auxiliary/scanner/http/dir_scanner
+use auxiliary/scanner/http/dir_scanner
+set RHOSTS 192.168.1.10
+set RPORT 80
+set THREADS 10
+run
+exit
+p3
+1. Open Burp Suite in the system.
+2. Select the Temporary Project option.
+3. Open the Proxy tab and enable Intercept.
+4. Open the browser configured with Burp Suite.
+5. Visit a sample website.
+6. Intercept the HTTP request sent by the browser.
+7. Analyze the request method, URL, headers and parameters.
+8. Forward the request and observe the server response.
+9. Turn off interception after completing the experiment.
+Procedure:
+Burp Suite is a graphical tool, so no separate coding is required.
+1. Open Burp Suite.
+2. Select Proxy → Intercept.
+3. Click Open Browser.
+4. Enter the following test URL:
+http://httpbin.org/get
+5. Observe the intercepted HTTP request.
+p4
+1. Start the program.
+2. Display a sample message to the user.
+3. Ask the user to identify whether the message is genuine or suspicious.
+4. Check the user&#39;s answer.
+5. Display whether the answer is correct or incorrect.
+6. Provide a safety awareness message.
+7. Stop the program.
+p5
+1. Start the program.
+2. Import the required Python socket module.
+3. Get the target IP address from the user.
+4. Define a list of commonly used ports.
+5. Scan each port using a socket connection.
+6. Identify whether the port is open or closed.
+7. Display the scanning results.
+8. Stop the program.
